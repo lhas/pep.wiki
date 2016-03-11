@@ -10,6 +10,10 @@ Aqui você descobrirá como o sistema como um todo funciona e como você deve pr
 * [Fluxo](https://github.com/dabwax/pep/wiki/Fluxo)
 * [Exercícios](https://github.com/dabwax/pep/wiki/Exerc%C3%ADcios)
 
+**Além disso, contamos com alguns tópicos que podem ser úteis para você:**
+* [Como criar um novo estudante](https://github.com/dabwax/pep/wiki/Como-criar-um-novo-estudante)
+* [O que são atores e como eles funcionam](https://github.com/dabwax/pep/wiki/O-que-s%C3%A3o-atores-e-como-eles-funcionam%3F)
+
 **Contamos com um administrador, onde você pode gerenciar as informações preenchidas no site.**
 
 Ele contém as seguintes páginas:
