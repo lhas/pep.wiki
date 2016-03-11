@@ -24,5 +24,6 @@ Para você cadastrar novos atores [clique aqui](http://pep.0e1dev.com/cms/dashbo
 Para você selecionar outro estudante [clique aqui](http://pep.0e1dev.com/cms/dashboard/set_current_user).
 
 **O ator esqueceu a senha, o que fazer?**
+
 Depois que você cadastra/edita as informações do ator, a senha é encriptada.
 Caso ocorra esquecimento da mesma, é necessário editar o ator na página de configuração de atores, e preencher uma nova senha.
