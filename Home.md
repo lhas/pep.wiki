@@ -16,8 +16,6 @@ Aqui você descobrirá como o sistema como um todo funciona e como você deve pr
 
 **Contamos com um administrador, onde você pode gerenciar as informações preenchidas no site.**
 
-Ele contém as seguintes páginas:
-
 * [Inputs](https://github.com/dabwax/pep/wiki/CMS---Inputs)
 * [Matérias](https://github.com/dabwax/pep/wiki/CMS-Mat%C3%A9rias)
 * [Gráficos](https://github.com/dabwax/pep/wiki/CMS-Gr%C3%A1ficos)
