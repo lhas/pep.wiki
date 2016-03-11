@@ -15,7 +15,8 @@ Nós chamamos de atores os responsáveis que acessarão o sistema. Classificamos
 * Coordenador
 * Mediador
 
-Para eles acessarem o site, eles devem acessar a página inicial: http://pep.0e1dev.com/
+Para eles acessarem o site, eles devem acessar a (página inicial)[http://pep.0e1dev.com/]
+
 Então, eles se identificarão e preencherão seu e-mail e senha (cadastrados previamente por você).
 
 Para você cadastrar novos atores [clique aqui](http://pep.0e1dev.com/cms/dashboard/config_actors).
