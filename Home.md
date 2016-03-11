@@ -4,7 +4,7 @@ Aqui você descobrirá como o sistema como um todo funciona e como você deve pr
 
 Atualmente, temos as seguintes páginas:
 
-* [Feed Home](https://github.com/dabwax/pep/wiki/Feed-(Home))
+* [Feed (Home)](https://github.com/dabwax/pep/wiki/Feed-(Home))
 * [Evolução](https://github.com/dabwax/pep/wiki/Evolu%C3%A7%C3%A3o)
 * [Inputs](https://github.com/dabwax/pep/wiki/Inputs)
 * [Fluxo](https://github.com/dabwax/pep/wiki/Fluxo)
@@ -12,8 +12,8 @@ Atualmente, temos as seguintes páginas:
 
 Contamos com um administrador, onde você pode gerenciar as informações preenchidas no site. Ele contém as seguintes páginas:
 
-* Inputs
-* Matérias
-* Gráficos
-* Permissões de Página
-* Configurações do PEP
+* [Inputs](https://github.com/dabwax/pep/wiki/CMS---Inputs)
+* [Matérias](https://github.com/dabwax/pep/wiki/CMS-Mat%C3%A9rias)
+* [Gráficos](https://github.com/dabwax/pep/wiki/CMS-Gr%C3%A1ficos)
+* [Permissões de Página](https://github.com/dabwax/pep/wiki/CMS-Permiss%C3%B5es-de-P%C3%A1gina)
+* [Configurações do PEP](https://github.com/dabwax/pep/wiki/CMS-Configura%C3%A7%C3%B5es-do-PEP)
