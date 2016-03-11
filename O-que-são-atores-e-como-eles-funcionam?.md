@@ -1,6 +1,6 @@
 Nós chamamos de atores os responsáveis que acessarão o sistema. Classificamos eles como:
 
-** Parentes **
+**Parentes**
 
 * Pai
 * Mãe
