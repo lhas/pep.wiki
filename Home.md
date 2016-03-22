@@ -2,13 +2,13 @@ Bem vindo a Wiki oficial do PEP, Plataforma de Ensino Personalizado.
 
 Aqui você descobrirá como o sistema como um todo funciona e como você deve proceder para configurá-lo corretamente.
 
-**Atualmente, temos as seguintes páginas:**
-
-* [Feed (Home)](https://github.com/dabwax/pep/wiki/Feed-(Home))
-* [Evolução](https://github.com/dabwax/pep/wiki/Evolu%C3%A7%C3%A3o)
-* [Inputs](https://github.com/dabwax/pep/wiki/Inputs)
-* [Fluxo](https://github.com/dabwax/pep/wiki/Fluxo)
-* [Exercícios](https://github.com/dabwax/pep/wiki/Exerc%C3%ADcios)
+**Recomendo a leitura das seguintes páginas:**
+* [0) Como configurar atores](https://github.com/dabwax/pep/wiki/Feed-(Home))
+* [1) Feed - A página inicial do PEP](https://github.com/dabwax/pep/wiki/Feed-(Home))
+* [2) Evolução - Onde a magia dos gráficos acontecem](https://github.com/dabwax/pep/wiki/Evolu%C3%A7%C3%A3o)
+* [3) Inputs - Cadastro de conteúdo é aqui](https://github.com/dabwax/pep/wiki/Inputs)
+* [4) Fluxo - Diálogo entre usuários](https://github.com/dabwax/pep/wiki/Fluxo)
+* [5) Exercícios - Prática para o nosso querido estudante](https://github.com/dabwax/pep/wiki/Exerc%C3%ADcios)
 
 **Além disso, contamos com alguns tópicos que podem ser úteis para você:**
 * [Como criar um novo estudante](https://github.com/dabwax/pep/wiki/Como-criar-um-novo-estudante)
