@@ -1,4 +1,4 @@
-![](http://dev.pep.0e1dev.com/img/logo_monster.png =250x)
+<img src="http://dev.pep.0e1dev.com/img/logo_monster.png" height="100" />
 
 Bem vindo a Wiki oficial do PEP, Plataforma de Ensino Personalizado.
 
