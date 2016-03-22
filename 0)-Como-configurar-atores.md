@@ -26,3 +26,5 @@ Logo embaixo do formulário, você verá uma tabela, listando todos os atores da
 ## Meu ator esqueceu a senha. Como posso trocá-la?
 
 Basta selecioná-lo na tabela de atores, clicando no lápis para editá-lo. Então, basta preencher o campo de Senha e salvar. Assim, a nova senha já irá prevalecer. :)
+
+Agora que você entendeu o que são atores e como configurá-los, [vamos entender como administrar o site](https://github.com/dabwax/pep/wiki/0.5)-Como-fa%C3%A7o-para-administrar-o-conte%C3%BAdo-do-site%3F).
