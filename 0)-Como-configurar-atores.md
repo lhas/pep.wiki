@@ -11,3 +11,18 @@ Cada ator é encaixado em uma categoria:
 
 Estas categorias são abas na página, como você pode ver:
 ![](http://i.imgur.com/CfxcI6M.png?1)
+
+## Adicionando novos atores
+![](http://i.imgur.com/DIEemiw.png)
+Logo após as abas, você terá um formulário de cinco campos (seis se for de escola), para você preencher de acordo. É necessário selecionar um cargo. Todos os campos são obrigatórios. Após você preencher todas as informações, clique em "Salvar Ator". Não é disparado nenhum e-mail aqui.
+
+## Editando atores existentes
+
+![](http://i.imgur.com/yxwPPoq.png)
+![](http://i.imgur.com/y4c9NeC.png)
+
+Logo embaixo do formulário, você verá uma tabela, listando todos os atores da aba atual. Na última coluna, você pode observar um botão com um lápis, ele é para editar o ator. Ao clicar neste botão, o formulário acima será preenchido com as informações do usuário. Irá aparecer ao lado do botão de "Salvar Ator", um botão de "Excluir Ator".
+
+## Meu ator esqueceu a senha. Como posso trocá-la?
+
+Basta selecioná-lo na tabela de atores, clicando no lápis para editá-lo. Então, basta preencher o campo de Senha e salvar. Assim, a nova senha já irá prevalecer. :)
