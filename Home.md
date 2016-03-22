@@ -1,3 +1,5 @@
+![](http://dev.pep.0e1dev.com/img/logo_monster.png)
+
 Bem vindo a Wiki oficial do PEP, Plataforma de Ensino Personalizado.
 
 Aqui você descobrirá como o sistema como um todo funciona e como você deve proceder para configurá-lo corretamente.
